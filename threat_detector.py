@@ -23,7 +23,7 @@ class ThreatDetector:
 
     def process_log(self, filepath):
         with open(filepath, newline="") as f:
-            reader = csv.DictReader(f)    # each row is a dict: row["source_ip"], ...
+            reader = csv.DictReader(f)    
             for row in reader:
                 self.total += 1
                 ip = row["source_ip"]

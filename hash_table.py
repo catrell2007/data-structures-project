@@ -1,9 +1,5 @@
 class HashTable:
     def __init__(self, initial_capacity=8):
-        # Initalize an empty hash table
-        # self.capacity: total available spots
-        # self.size: count of stored key-value pairs
-        # self.table: internal list initialized to None
         self.capacity = initial_capacity
         self.size = 0
         self.table = [None] * self.capacity
@@ -12,8 +8,7 @@ class HashTable:
 
 
     def _hash(self, key):
-        # Return the startinf array for a given key
-        # Uses pythons built-in hash() modulo capacity
+        # Return the starting array for a given key
         return hash(key) % self.capacity 
 
     def load_factor(self):
